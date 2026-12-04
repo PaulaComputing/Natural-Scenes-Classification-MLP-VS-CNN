@@ -4,7 +4,7 @@
 Prototipo funcional de clasificación automática de imágenes basado en redes neuronales profundas, desarrollado bajo la metodología **CRISP-DM**. El proyecto compara el desempeño de un modelo base Perceptrón Multicapa (**MLP**) frente a una Red Neuronal Convolucional (**CNN**) regularizada para categorizar entornos naturales con alta similitud visual.
 
 * **Asignatura:** Técnicas Avanzadas de Machine Learning I (TLY1102)
-* **Autores:** Diego Muñoz, Paula Leiva, Sofía Paillalef
+* **Autores:** Contribuidores del repositorio y proyecto en Google Colab
 * **Fecha:** Noviembre 2026
 * **Tecnologías:** Python 3, TensorFlow / Keras, Scikit-Learn, KaggleHub, Matplotlib, Seaborn
 
