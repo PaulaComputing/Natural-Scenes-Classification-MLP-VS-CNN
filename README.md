@@ -1,5 +1,4 @@
-# natural-scenes-classification-mlp-vs-cnn
-
+# Natural-Scenes-Classification-MLP-VS-CNN
 # Clasificación Automática de Escenarios Naturales con Deep Learning (MLP vs. CNN)
 
 Prototipo funcional de clasificación automática de imágenes basado en redes neuronales profundas, desarrollado bajo la metodología **CRISP-DM**. El proyecto compara el desempeño de un modelo base Perceptrón Multicapa (**MLP**) frente a una Red Neuronal Convolucional (**CNN**) regularizada para categorizar entornos naturales con alta similitud visual.
